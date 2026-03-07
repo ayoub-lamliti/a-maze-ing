@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mazegen"
+version = "1.0.0"
+description = "A-Maze-ing maze generator project for 42"
+authors = [
+    { name = "alamliti and jamdah" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+a-maze-ing = "a_maze_ing:main"
+
+[tool.setuptools]
+packages = ["mazegen"]
+py-modules = ["a_maze_ing"]
